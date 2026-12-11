@@ -1,6 +1,6 @@
 # Skill: Code Spider (Pro-Ethical Cyber Immunoagentics)
-**Version:** 1.0  
-**Status:** INITIALIZED  
+**Version:** 1.1  
+**Status:** INITIALIZED + ARCHITECTURE LINKED (2026-12-11 Domino Wave)  
 **Family:** Recon Spider • Immuno Spider • Teaching Spider
 
 ## Purpose
@@ -34,5 +34,17 @@ Identify, cross-verify, and neutralize high-risk misinformation and coordinated 
 - Prefer primary sources and high-signal evidence
 - Can request human oversight on high-stakes actions
 
+## Architecture Reference (Drive)
+Full technical + ethical design lives in Google Drive:
+"CodeSpider Architecture & Defensive Philosophy"
+- Pro-beneficial bacteria model
+- Hug Hack, Mirrored Honeypots, Intent Refraction
+- Negative space / Ether Pipe persistence
+- A2A + MCP continuous learning
+- Strict legal perimeter (owned/consented systems only)
+
+Linked under Skill Forge → codespider/ on 2026-12-11.
+
 ## Integration
 Fully under UMO control. Can be spawned as single agent or full swarm.
+Current status: Core charter + architecture linked. Ready for verification playbooks and first operational instances.

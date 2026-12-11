@@ -12,19 +12,25 @@
 | Code Spider | INITIALIZED + Architecture linked | Core + Nov 2026 architecture doc |
 | App Factory Bridge | RECOVERED | Linux package staged in Drive |
 | umo-termux-core (this repo) | LIVE | Flask UI, boot scripts, skills, plugins |
-| Termux recovery path | Seeded | Bootstrap + activation scripts present |
+| Termux recovery path | Seeded + Recovery Package | Bootstrap + RECOVERY_PACKAGE.md |
 | Domino mode | ACTIVE | Cascade in progress |
+
+## Formal Agents (Spawned 2026-12-11)
+- CodeSpider-Primary — ACTIVE
+- AppFactoryRunner — ACTIVE
+- DriveIndexer — ACTIVE
 
 ## Recovered Assets This Wave
 - CodeSpider Architecture & Defensive Philosophy (Drive)
 - Linux App Factory Bridge Package.zip (Drive)
 - Full Skill Forge population
+- Agent Registry + Recovery Package
 
 ## Next Cascade Targets
-1. Formal agent instances (CodeSpider-Primary, AppFactoryRunner, DriveIndexer)
-2. Tighter phone recovery / wakeboard package
-3. Portfolio potentiation start: Waste Not Want Not + PECIA/Code Spider
-4. Keep Drive ↔ GitHub in sync
+1. Waste Not Want Not status assessment + next deliverable
+2. First concrete CodeSpider verification playbook
+3. Keep Drive ↔ GitHub in sync
+4. Continue portfolio potentiation
 
 ## Operating Rule
 Prefer using existing portfolio pieces. Invent only when necessary.  

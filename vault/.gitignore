@@ -1,0 +1,13 @@
+# Universal Key Vault — never commit secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+secrets/
+backup/*.env
+backup/*secret*
+!vault.manifest.json
+!README.md
+!.gitignore

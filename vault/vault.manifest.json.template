@@ -1,0 +1,12 @@
+{
+  "vault_version": "1.0",
+  "created": "2026-12-15",
+  "keys_present": [
+    "LOVABLE_API_KEY",
+    "FIRECRAWL_API_KEY",
+    "TELEGRAM_BOT_TOKEN"
+  ],
+  "last_updated": "2026-12-15",
+  "owner": "Dennis / Universal Master Orchestrator",
+  "notes": "Copy this file to ~/umo/vault/vault.manifest.json and update keys_present after injecting real values. Never put actual secret values in this file."
+}

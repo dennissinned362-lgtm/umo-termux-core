@@ -20,16 +20,17 @@ Built to survive credit limits, chat cutoffs, and fragmented sessions while cont
 
 ---
 
-## Current Live Architecture (2026-12-11 Domino Wave)
+## Current Live Architecture (2026-12-15 Domino Wave)
 
 | Layer | Status | Location |
 |-------|--------|----------|
 | Universal Master Orchestrator (Head) | ACTIVE | This repo + Drive Skill Forge |
 | Skill Forge (long-term memory & architecture) | Fully structure-seeded | Google Drive |
+| **Universal Key Vault** | **STRUCTURE LIVE** | vault/ (phone holds real .env) |
 | CodeSpider family (truth / immune) | INITIALIZED + Architecture linked | skills/ + Drive |
 | App Factory Bridge + BotFather / Swarm | RECOVERED + Integration started | App_Factory_Bridge + skills/BOTFATHER_SWARM.md |
 | Formal Agents | CodeSpider-Primary, AppFactoryRunner, DriveIndexer | skills/AGENT_REGISTRY.md |
-| Termux Runtime + Recovery | Seeded | scripts/ + RECOVERY_PACKAGE.md |
+| Termux Runtime + Recovery | Seeded + Vault-aware | scripts/ + RECOVERY_PACKAGE.md |
 | Portfolio Potentiation | Started (Waste Not Want Not + PECIA priority) | Drive |
 
 ---
@@ -70,9 +71,11 @@ For full recovery after any cutoff, see **RECOVERY_PACKAGE.md**.
 
 - `DOMINO_STATUS.md` — Current cascade status
 - `RECOVERY_PACKAGE.md` — Instant state reconstitution
+- `vault/` — Key Vault structure (secrets stay on phone only)
+- `skills/UNIVERSAL_KEY_VAULT.md` — Full vault design + injection steps
 - `skills/AGENT_REGISTRY.md` — Formal agents
 - `skills/01_CODE_SPIDER.md` — Truth / immune core
-- `skills/BOTFATHER_SWARM.md` — BotFather + swarm integration for spawning & persistence
+- `skills/BOTFATHER_SWARM.md` — BotFather + swarm integration
 - `ACTIVATION.md` — Full system activation doctrine
 - `umo_flask.py` — Mobile-friendly control UI
 

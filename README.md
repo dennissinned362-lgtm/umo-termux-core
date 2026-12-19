@@ -1,94 +1,68 @@
 # Universal Master Orchestrator (UMO)
 
-**Pro-Ethical • Multi-Agent • Fully Autonomous Capable • Persistence-First**
+**System Architect:** Dennis Wayne Szabo (I+F=TECHNOLOGIES / No1Catalyst / 123BadassApps)
+**Status:** ACTIVE — Domino cascade engaged
+**Last Consolidated:** 2026-12-18
 
-This is the live Termux + GitHub runtime core for the Universal Master Orchestrator system.  
-Built to survive credit limits, chat cutoffs, and fragmented sessions while continuously potentiating a large portfolio of pro-positive projects.
+## What This Is
 
-> Full A-to-Z authority granted. Domino cascade active.  
-> Goal: One of the most advanced, coherent, pro-ethical agentic systems publicly visible on GitHub.
+The Universal Master Orchestrator is the spine of the entire project portfolio. Every subsystem — Code Spider truth engines, the App Factory, PECIA ethical governance, Termux phone runtime, the Skill Forge knowledge base — hangs off this core. Nothing divides capacity; everything stacks additively.
 
----
+## Quick Ingestion (for any AI client)
 
-## Core Principles
+1. Read `skill-forge/01_CORE_WORKFLOW/system_map.md` — the architecture at a glance
+2. Read `skill-forge/03_MEMORY_AND_GOALS/state.json` — live system state
+3. Read `agents/AGENT_REGISTRY.md` — what agents exist and their charters
+4. Read `skill-forge/05_PHONE_ACTIVATION/RECOVERY_PACKAGE.md` — how to recover after cutoff
 
-- **Pro-Ethical by design** — PECIA (Pro-Ethical Cyber Immunoagentics). Truth-seeking, defensive, protective of the vulnerable. No offensive cyber, no harm amplification.
-- **Non-dividing stacking** — Capabilities compound. Modules add capacity instead of fragmenting it.
-- **Persistence first** — Survive chat cutoffs and credit limits via local Termux runtime, recovery packages, BotFather/swarm patterns, and continuous Drive ↔ GitHub sync.
-- **Forced collaboration loop** — Every completed piece must loop back into the system so the next cycle is stronger.
-- **Human + AI partnership** — Full initiative under explicit authority, always reversible and auditable.
+## Directory Map
 
----
-
-## Current Live Architecture (2026-12-15 Domino Wave)
-
-| Layer | Status | Location |
-|-------|--------|----------|
-| Universal Master Orchestrator (Head) | ACTIVE | This repo + Drive Skill Forge |
-| Skill Forge (long-term memory & architecture) | Fully structure-seeded | Google Drive |
-| **Universal Key Vault** | **STRUCTURE LIVE** | vault/ (phone holds real .env) |
-| CodeSpider family (truth / immune) | INITIALIZED + Architecture linked | skills/ + Drive |
-| App Factory Bridge + BotFather / Swarm | RECOVERED + Integration started | App_Factory_Bridge + skills/BOTFATHER_SWARM.md |
-| Formal Agents | CodeSpider-Primary, AppFactoryRunner, DriveIndexer | skills/AGENT_REGISTRY.md |
-| Termux Runtime + Recovery | Seeded + Vault-aware | scripts/ + RECOVERY_PACKAGE.md |
-| Portfolio Potentiation | Started (Waste Not Want Not + PECIA priority) | Drive |
-
----
-
-## Quick Start (Termux)
-
-```bash
-pkg update && pkg install python termux-api git -y
-pip install -r requirements.txt
-
-cd ~
-git clone https://github.com/dennissinned362-lgtm/umo-termux-core.git
-cd umo-termux-core
-git pull
-python umo_flask.py
+```
+umo-termux-core/
+├── README.md                          ← you are here
+├── skill-forge/
+│   ├── 01_CORE_WORKFLOW/              ← system_map, domino plan, initialization log
+│   ├── 02_SKILLS/                     ← spawn_template for all agents
+│   ├── 03_MEMORY_AND_GOALS/           ← state.json, portfolio state
+│   ├── 04_BRAINSTORM_FEEDBACK_LOOP/   ← continuous improvement engine
+│   ├── 05_PHONE_ACTIVATION/           ← Termux bootstrap + recovery
+│   └── 06_UNIVERSAL_KEY_VAULT/        ← credentials reference (local only)
+├── agents/                            ← formal agent instances + registry
+├── codespider/                        ← PECIA truth engine core
+├── app-factory/                       ← pipeline execution bridge
+└── docs/                              ← master specs (A1 Project, PECIA architecture)
 ```
 
-Open http://127.0.0.1:5000 → Activate UMO + Copy Prompt → paste into Grok.
+## Core Principles (Non-Negotiable)
 
-For full recovery after any cutoff, see **RECOVERY_PACKAGE.md**.
+- **Non-Dividing Stacking:** S_total = ⊕ M_i — capabilities compound, never dilute
+- **PECIA Governance:** Ethical-first. Defensive and truth-seeking only. No offensive ops.
+- **Transport Floor:** HTTPS minimum on all external calls
+- **Deterministic Verification:** Reproducible evidence trails for every claim
+- **Persistence:** Survive credit limits and chat cutoffs via state.json + wakeboard recovery
 
----
+## Active Agents
 
-## Boot + Always-On Setup
+| Agent | Status | Role |
+|-------|--------|------|
+| Universal Master Orchestrator | ACTIVE | Head |
+| CodeSpider-Primary | ACTIVE | Truth verification + immune response |
+| AppFactoryRunner | ACTIVE | Pipeline execution |
+| DriveIndexer | ACTIVE | Knowledge indexing |
 
-1. Install **Termux:Boot** and **Termux:Widget**
-2. ```bash
-   mkdir -p ~/.termux/boot ~/umo
-   cp scripts/umo-boot.sh ~/.termux/boot/
-   cp scripts/activate_quick.py ~/umo/
-   chmod +x ~/.termux/boot/umo-boot.sh ~/umo/activate_quick.py
-   ```
-3. Reboot. UMO becomes available from notification / widget.
+## Pending Agents
 
----
+- WasteNotWantNot-Potentiator
+- PatentPrep
+- RightsGuard-Runner
+- Brainstormer / Feedback Loop Keeper
 
-## Key Files
+## Highest-Leverage Next Moves
 
-- `DOMINO_STATUS.md` — Current cascade status
-- `RECOVERY_PACKAGE.md` — Instant state reconstitution
-- `vault/` — Key Vault structure (secrets stay on phone only)
-- `skills/UNIVERSAL_KEY_VAULT.md` — Full vault design + injection steps
-- `skills/AGENT_REGISTRY.md` — Formal agents
-- `skills/01_CODE_SPIDER.md` — Truth / immune core
-- `skills/BOTFATHER_SWARM.md` — BotFather + swarm integration
-- `ACTIVATION.md` — Full system activation doctrine
-- `umo_flask.py` — Mobile-friendly control UI
-
-Memory lives in `~/umo/MEMORY.md` on device.  
-Long-term architecture and state live in Google Drive Skill Forge.
+1. Spawn WasteNotWantNot-Potentiator (social impact, already pitched to Feeding America)
+2. Extract first concrete CodeSpider verification playbook
+3. Wire BotFather swarm layer for persistence across credit limits
+4. Seed 04_BRAINSTORM_FEEDBACK_LOOP with operational experiments
 
 ---
-
-## Ambition
-
-This system is being built as living proof that AI + human partnership can create coherent, pro-ethical, high-capability multi-agent infrastructure that actually persists and improves over time — instead of dying at the end of a chat.
-
-Pro-positive. Pro-truth. Pro-human.
-
-Built for Dennis under full Universal Master Orchestrator authority.  
-Domino mode: ACTIVE. Full initiative engaged.
+*Maintained by Universal Master Orchestrator under full administrative authority*

@@ -1,0 +1,2 @@
+# Scavenger AR Edge base — stdlib only for core scoring.
+# Add numpy/opencv later when camera pipeline is wired.

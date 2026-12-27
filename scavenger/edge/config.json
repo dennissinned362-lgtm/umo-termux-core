@@ -1,0 +1,22 @@
+{
+  "version": "0.1.0-edge",
+  "mode": "phone_only_field",
+  "thresholds": {
+    "morph_keep": 3.5,
+    "morph_border": 1.5,
+    "thermal_dig": 0.55,
+    "thermal_strong": 0.75,
+    "size_outlier_mm": 8.0
+  },
+  "doctrine": {
+    "thermal_is_dig_not_id": true,
+    "never_thermal_alone": true,
+    "nodules_spikes_are_giveaways": true,
+    "natural_moissanite_extremely_rare": true,
+    "lab_moissanite_is_thermal_false_positive_class": true,
+    "prefer_dump_over_false_keep": true
+  },
+  "targets": ["diamond", "corundum_ruby_sapphire", "native_gold"],
+  "uncle_sam_rough_ct": 40.23,
+  "park": "Crater of Diamonds State Park / Prairie Creek"
+}
